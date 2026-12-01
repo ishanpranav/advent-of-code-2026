@@ -1,5 +1,5 @@
 # Makefile
-# Copyright (c) 2026 Ishan Pranav
+# Copyright (c) 2026 Ishan Pranav and Iris Lim
 # Licensed under the MIT license.
 
 CC = clang
