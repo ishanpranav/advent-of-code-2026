@@ -53,3 +53,7 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Advent of Code 2026
+
+data/day*.txt
