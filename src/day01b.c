@@ -61,7 +61,7 @@ int main(void)
 
     Frequency top[3];
 
-    for (int i = 0; i < 3; i++)
+    for (unsigned int i = 0; i < 3; i++)
     {
         top[i].count = INT_MIN;
     }
