@@ -59,12 +59,7 @@ int main(void)
         frequencies[id]--;
     }
 
-    Frequency top[3];
-
-    for (unsigned int i = 0; i < 3; i++)
-    {
-        top[i].count = INT_MIN;
-    }
+    Frequency top[3] = { INT_MIN, INT_MIN, INT_MIN };
 
     for (unsigned int i = 0; i < idCount; i++) 
     {
