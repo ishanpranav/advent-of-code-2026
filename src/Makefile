@@ -6,10 +6,13 @@ CC = clang
 CFLAGS = -fsanitize=undefined -gdwarf-4 -O3 -pedantic -std=c99 -Wall -Wextra
 
 all: \
-	day01a day01b
+	day01a.out day01b.out \
+	day02a.out day02b.out
 
-%: %.c
-	$(CC) $(CFLAGS) $< -o $@.out
+%.out: %.c
+	$(CC) $(CFLAGS) $< -o $@
 
 clean:
 	rm -f *.out
+
+.PHONY: all clean
