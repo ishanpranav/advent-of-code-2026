@@ -57,10 +57,7 @@ int main(void)
 
             for (unsigned int r = left; r <= right; r++)
             {
-                if (j + k < n + r &&
-                    j >= r && 
-                    j + k >= r + r &&
-                    set[i + r][j + k - r] &&
+                if (set[i + r][j + k - r] &&
                     set[i + k - r][j - r] &&
                     set[i + k][j + k - r - r])
                 {
