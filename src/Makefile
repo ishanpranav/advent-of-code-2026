@@ -7,7 +7,8 @@ CFLAGS = -fsanitize=undefined -gdwarf-4 -O3 -pedantic -std=c99 -Wall -Wextra
 
 all: \
 	day01a.out day01b.out \
-	day02a.out day02b.out
+	day02a.out day02b.out \
+	day03a.out day03b.out
 
 %.out: %.c
 	$(CC) $(CFLAGS) $< -o $@
