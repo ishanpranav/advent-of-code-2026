@@ -47,12 +47,13 @@ int main(void)
 
     for (unsigned int t = 0; t < count; t++)
     {
-        for (unsigned int k = 1; k < m - list[t].i; k++)
+        unsigned int i = list[t].i;
+        unsigned int j = list[t].j;
+        unsigned int right = (m - i < n - j) ? m - i : n - j;
+
+        for (unsigned int k = 1; k < right; k++)
         {
-            if (list[t].j + k < n &&
-                set[list[t].i + k][list[t].j] &&
-                set[list[t].i][list[t].j + k] &&
-                set[list[t].i + k][list[t].j + k])
+            if (set[i + k][j] && set[i][j + k] && set[i + k][j + k])
             {
                 squares++;
             }
