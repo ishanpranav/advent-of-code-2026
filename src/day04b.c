@@ -31,9 +31,8 @@ static bool is_valid_period(
     for (size_t i = 0; i < period; i++)
     {
         char color = barcode[i];
-        size_t j = i + period;
-
-        while (j < length)
+        
+        for (size_t j = i + period; j < length; j += period)
         {
             if (color == '?')
             {
@@ -44,8 +43,6 @@ static bool is_valid_period(
             {
                 return false;
             }
-
-            j += period;
         }
     }
 
