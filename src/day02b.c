@@ -36,7 +36,7 @@ int main(void)
     unsigned int distance = 0;
     bool set[6] = { 0 };
     
-    for (char* p = program; *p; p++)
+    for (const char* p = program; *p; p++)
     {
         unsigned int index = get_waypoint_index(*p);
 

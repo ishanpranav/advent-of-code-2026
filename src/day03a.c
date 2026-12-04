@@ -27,7 +27,7 @@ int main(void)
     {
         n = 0;
 
-        for (char* p = line; *p; p++)
+        for (const char* p = line; *p; p++)
         {
             if (*p == '#')
             {
